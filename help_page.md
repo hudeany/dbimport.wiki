@@ -18,7 +18,7 @@ Java DB CSV Import Help page
     -m: column mappings (separated by semicolon or linebreak): when not configured a simple mapping by column names is used
         Mapping entry format: dbcolumnname=\"data column name\" <formatinfo>
         <formatinfo> may be decimal delimiter (default .), date pattern (default dd.MM.yyyy HH:mm:ss) or file
-			+"\t\tExample: 'db1=\"def 1\" ,;db2=\"def 2\" .;db3=\"def 3\" dd.MM.yyyy HH:mm:ss;db4=\"def 4\" file'
+        Example: 'db1=\"def 1\" ,;db2=\"def 2\" .;db3=\"def 3\" dd.MM.yyyy HH:mm:ss;db4=\"def 4\" file'
     -mf: column mapping file, containing the mapping entries of -m
     -n 'NULL': set a string for null values (only for csv and xml, default is '')
     -l: log import information in .log files
