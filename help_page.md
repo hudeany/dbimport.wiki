@@ -1,9 +1,9 @@
-Java DB CSV Import Help page
+# Java DB CSV Import Help page #
 
     Usage: java -jar DbCsvImport.jar [-gui] [optional parameters] dbtype hostname[:port] username dbname tablename importfilepath [password]
     Simple usage: java -jar DbCsvImport.jar dbtype hostname username dbname tablename importfilepath
 
-    mandatory parameters
+    ## mandatory parameters ##
     dbtype: mysql | oracle | postgresql | firebird | sqlite | derby | hsql
     hostname: with optional port (not needed for sqlite and derby)
     username: username (not needed for sqlite and derby)
@@ -12,7 +12,7 @@ Java DB CSV Import Help page
     importfilepath: file to import, maybe zipped (.zip)
     password: is asked interactivly, if not given as parameter (not needed for sqlite and derby)
 
-    optional parameters
+    ## optional parameters ##
     -x importDataFormat: Data import format, default format is CSV
         importDataFormat: CSV | JSON | XML | SQL
     -m: column mappings (separated by semicolon or linebreak): when not configured a simple mapping by column names is used
@@ -38,7 +38,7 @@ Java DB CSV Import Help page
     -create: scan data and create suitable table, if not exists
     -logerrors: log error data items in file
 
-    global/single parameters
+    ## global/single parameters ##
     -help: show this help manual
     -gui: open a GUI
     -version: show current local version of this tool
