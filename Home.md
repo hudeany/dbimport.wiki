@@ -36,13 +36,10 @@ Those can be downloaded at following locations:
 * HSQL: http://hsqldb.org/download
 
 When using the DbCsvImport.jar for the first import, the console version asks for the driver location and stores it in %HOME%/.DbCsvImport.config file for later uses.
-In GUI mode the file %HOME%/.DbCsvExport.config is also created, but contains no data. The driver location can be selected in GUI.
+In GUI mode the file %HOME%/.DbCsvImport.config is also created, but contains no data. The driver location can be selected in GUI.
 
 The application contains a JavaUtilities library, written and maintained by the same developer:
 https://github.com/hudeany/java-utilities-no-dependencies
-
-Import parameters allow to export a single SQL-select statement or a list (separated by blanks, comma or semicolon) of tables with wildcards '\*' and/or '?' and the '!'-operator to ignore some tables also with wildcards '\*' and/or '?'.
-For example: mytables_*_tbl,!mytables_not_this_tbl
 
 Optional parameter log files for the imported data file are available, which include information about the import parameters like separator or statistics.
 
