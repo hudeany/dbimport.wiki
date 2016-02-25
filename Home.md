@@ -1,7 +1,7 @@
 # Java DB CSV Import #
 
 ## Features ##
-* Optional import from CSV, JSON o XML format
+* Optional import from CSV, JSON or XML format
 * GUI and console mode
 * Importmodes: Clear beafore insert, Insert new entries, Update existing entries, Update and Insert
 * Use any import encoding
