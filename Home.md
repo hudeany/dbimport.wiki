@@ -38,9 +38,6 @@ Those can be downloaded at following locations:
 When using the DbCsvImport.jar for the first import, the console version asks for the driver location and stores it in %HOME%/.DbCsvImport.config file for later uses.
 In GUI mode the file %HOME%/.DbCsvImport.config is also created, but contains no data. The driver location can be selected in GUI.
 
-The application contains a JavaUtilities library, written and maintained by the same developer:
-https://github.com/hudeany/java-utilities-no-dependencies
-
 Optional parameter log files for the imported data file are available, which include information about the import parameters like separator or statistics.
 
 If DB is only available via SSH-tunnel any local port may be used for db connection.
